@@ -246,6 +246,17 @@
             h1 {
                 font-size: 2em;
             }
+
+            .section-header {
+                flex-direction: column;
+                gap: 10px;
+                align-items: flex-start;
+            }
+
+            .header-actions {
+                width: 100%;
+                justify-content: space-between;
+            }
         }
 
         .hidden {
@@ -346,4 +357,59 @@
             line-height: 1.8;
             margin: 15px 0;
             text-align: justify;
+        }
+
+        /* Estilos para móvil del modal */
+        @media (max-width: 768px) {
+            .modal-content {
+                width: 95%;
+                max-height: 90vh;
+                margin: 20px;
+                overflow-y: auto;
+            }
+
+            .modal-header {
+                padding: 15px 20px;
+            }
+
+            .modal-header h2 {
+                font-size: 1.2em;
+            }
+
+            .close-modal {
+                font-size: 2.5em;
+                padding: 10px;
+                min-width: 50px;
+                min-height: 50px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: rgba(255, 95, 86, 0.2);
+                border-radius: 8px;
+                margin: -5px -10px -5px 0;
+            }
+
+            .close-modal:active {
+                background: rgba(255, 95, 86, 0.4);
+                transform: scale(0.95);
+            }
+
+            .modal-body {
+                padding: 20px;
+                font-size: 0.95em;
+            }
+
+            .doc-title {
+                font-size: 1.1em;
+            }
+
+            .doc-text {
+                font-size: 1em;
+                line-height: 1.6;
+            }
+
+            .doc-divider {
+                font-size: 0.7em;
+                overflow-x: auto;
+            }
         }
