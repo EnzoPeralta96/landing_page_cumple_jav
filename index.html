@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>¡Feliz Cumpleaños Javier! 🎉</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎂 ¡Feliz Cumpleaños Javier! 🎉</h1>
+            <img src="img/jav.png" alt="Javier" class="profile-img">
+            <p class="subtitle">Un mensaje especial en C#</p>
+        </header>
+
+        <!-- Audio de cumpleaños -->
+        <audio id="birthdayMusic" loop>
+            <source src="shared/cumpleanos.mp3" type="audio/mpeg">
+        </audio>
+
+        <div class="content">
+            <div class="code-section">
+                <div class="section-header">
+                    <span>📄 feliz_cumple.cs</span>
+                    <div class="header-actions">
+                        <button class="doc-button" onclick="toggleDocumentation()" title="Ver documentación">
+                            📖 Documentación
+                        </button>
+                        <div class="dots">
+                            <div class="dot red"></div>
+                            <div class="dot yellow"></div>
+                            <div class="dot green"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="code-content">
+                    <pre><code><span class="line-number"> 1</span><span class="keyword">using</span> System;
+<span class="line-number"> 2</span><span class="keyword">using</span> System.Threading;
+<span class="line-number"> 3</span>
+<span class="line-number"> 4</span><span class="keyword">namespace</span> FelizCumpleJavier
+<span class="line-number"> 5</span>{
+<span class="line-number"> 6</span>    <span class="keyword">class</span> <span class="type">Program</span>
+<span class="line-number"> 7</span>    {
+<span class="line-number"> 8</span>        <span class="keyword">static</span> <span class="keyword">void</span> <span class="method">Main</span>(<span class="keyword">string</span>[] args)
+<span class="line-number"> 9</span>        {
+<span class="line-number">10</span>            <span class="comment">// Configuración inicial</span>
+<span class="line-number">11</span>            <span class="keyword">string</span> mentorName = <span class="string">"Javier"</span>;
+<span class="line-number">12</span>            <span class="type">DateTime</span> today = <span class="type">DateTime</span>.Now;
+<span class="line-number">13</span>
+<span class="line-number">14</span>            <span class="type">Console</span>.Title = <span class="string">$"Celebrating {mentorName}"</span>;
+<span class="line-number">15</span>            <span class="type">Console</span>.ForegroundColor = <span class="type">ConsoleColor</span>.Cyan;
+<span class="line-number">16</span>
+<span class="line-number">17</span>            <span class="keyword">try</span>
+<span class="line-number">18</span>            {
+<span class="line-number">19</span>                <span class="type">Console</span>.<span class="method">WriteLine</span>(<span class="string">"\n Inicializando protocolo de celebración..."</span>);
+<span class="line-number">20</span>                <span class="type">Thread</span>.<span class="method">Sleep</span>(1500);
+<span class="line-number">21</span>                <span class="type">Console</span>.<span class="method">Clear</span>();
+<span class="line-number">22</span>
+<span class="line-number">23</span>                <span class="type">Console</span>.<span class="method">WriteLine</span>(<span class="string">"\t*************************************************"</span>);
+<span class="line-number">24</span>                <span class="type">Console</span>.<span class="method">WriteLine</span>(<span class="string">$"\t     ¡FELIZ CUMPLEAÑOS, {mentorName.ToUpper()}!   "</span>);
+<span class="line-number">25</span>                <span class="type">Console</span>.<span class="method">WriteLine</span>(<span class="string">"\t*************************************************"</span>);
+<span class="line-number">26</span>
+<span class="line-number">27</span>                <span class="type">Console</span>.ForegroundColor = <span class="type">ConsoleColor</span>.White;
+<span class="line-number">28</span>                <span class="type">Console</span>.<span class="method">WriteLine</span>(<span class="string">"\n\tEjecutando lista de agradecimientos:\n"</span>);
+<span class="line-number">29</span>
+<span class="line-number">30</span>                <span class="keyword">string</span>[] wishes = {
+<span class="line-number">31</span>                    <span class="string">" [+] Salud y éxito en todos los proyectos."</span>,
+<span class="line-number">32</span>                    <span class="string">" [+] Un año lleno de código limpio y cero bugs."</span>,
+<span class="line-number">33</span>                    <span class="string">" [+] Gracias por ser inspiración y guía."</span>
+<span class="line-number">34</span>                };
+<span class="line-number">35</span>
+<span class="line-number">36</span>                <span class="keyword">foreach</span> (<span class="keyword">var</span> wish <span class="keyword">in</span> wishes)
+<span class="line-number">37</span>                {
+<span class="line-number">38</span>                    <span class="type">Console</span>.<span class="method">WriteLine</span>(wish);
+<span class="line-number">39</span>                    <span class="type">Thread</span>.<span class="method">Sleep</span>(500);
+<span class="line-number">40</span>                }
+<span class="line-number">41</span>
+<span class="line-number">42</span>                <span class="type">Console</span>.<span class="method">WriteLine</span>(<span class="string">"\n\t-------------------------------------------------"</span>);
+<span class="line-number">43</span>                <span class="type">Console</span>.<span class="method">WriteLine</span>(<span class="string">"\t   return \"¡Que pases un día excelente!\";"</span>);
+<span class="line-number">44</span>                <span class="type">Console</span>.<span class="method">WriteLine</span>(<span class="string">"\t-------------------------------------------------"</span>);
+<span class="line-number">45</span>            }
+<span class="line-number">46</span>            <span class="keyword">catch</span> (<span class="type">Exception</span> ex)
+<span class="line-number">47</span>            {
+<span class="line-number">48</span>                <span class="type">Console</span>.<span class="method">WriteLine</span>(<span class="string">"Error: No se puede procesar tanta gratitud."</span>);
+<span class="line-number">49</span>            }
+<span class="line-number">50</span>
+<span class="line-number">51</span>            <span class="type">Console</span>.<span class="method">Read</span>();
+<span class="line-number">52</span>        }
+<span class="line-number">53</span>    }
+<span class="line-number">54</span>}</code></pre>
+                </div>
+            </div>
+
+            <div class="console-section">
+                <div class="section-header">
+                    <span>💻 Consola C#</span>
+                    <div class="button-group">
+                        <button class="run-button" id="runBtn" onclick="runProgram()">
+                            ▶ dotnet run
+                        </button>
+                        <button class="music-button" id="musicBtn" onclick="toggleMusic()" title="Reproducir/Pausar música">
+                            🎵
+                        </button>
+                    </div>
+                </div>
+                <div class="console-content" id="console">
+                    <div class="console-line white">C:\FelizCumpleJavier&gt; <span class="cursor"></span></div>
+                    <div class="console-line white" style="margin-top: 20px; opacity: 0.6;">
+                        Presiona "dotnet run" para ejecutar el programa...
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Documentación -->
+    <div id="docModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>📖 Nota del Desarrollador</h2>
+                <span class="close-modal" onclick="toggleDocumentation()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="doc-divider">════════════════════════════════════════════════════════</div>
+                <p class="doc-title">Estimado Javier:</p>
+                <p class="doc-text">
+                    Más que un jefe o un profesor, has sido un verdadero mentor.
+                    Gracias por la paciencia enseñándome .NET, por confiar en mí
+                    como ayudante y por darme la gran oportunidad de formar parte
+                    de tu equipo en Dintico.
+                </p>
+                <p class="doc-text">
+                    Mi crecimiento profesional es resultado de tu guía.
+                    Toda mi admiración, aprecio y respeto hoy y siempre.
+                    <br>
+                    Un gran abrazo en este dia especial! 🎉🎂
+                    <br>
+                    Att : Enzo.
+                </p>
+                <div class="doc-divider">════════════════════════════════════════════════════════</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/runing_program.js"></script>
+</body>
+</html>
